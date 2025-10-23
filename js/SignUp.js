@@ -22,13 +22,19 @@ function registerUser() {
   var isExist = false;
 
   if (!userInfo.name || !userInfo.email || !userInfo.password) {
-    document.querySelector(".not-valid").innerHTML = "All inputs is required";
+    
+    msg.classList.replace("text-success", "text-danger");
+
+  msg.innerHTML = "All inputs is required";
     return;
   }
 
   var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   if (!emailRegex.test(emailInput.value)) {
-    document.querySelector(".not-valid").innerHTML = "Email not valid";
+  
+    msg.classList.replace("text-success", "text-danger");
+
+  msg.innerHTML = "Email not valid";
     return;
   }
 
