@@ -1,0 +1,62 @@
+:root {
+  --bg-color: #24353f;
+  --text-color: #17a2b8;
+}
+
+
+
+body {
+  background: var(--bg-color);
+  font-family: helvetica;
+}
+
+.input_group,
+.group {
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+
+.input_group h1 {
+  color: var(--text-color);
+  font-size: 2.5rem;
+  font-weight: 500;
+  font-family: helvetica;
+}
+
+.input_group input {
+  background-color: transparent;
+  color: #fff;
+}
+
+.input_group input::placeholder {
+  color: #ffffff8f;
+}
+
+.input_group input:focus {
+  background-color: transparent;
+  color: aliceblue;
+  box-shadow: none;
+}
+
+.input_group .btn:hover {
+  color: #fff;
+}
+
+.input_group p a {
+  text-decoration: none;
+}
+
+.input_group p a:hover {
+  text-decoration: underline;
+}
+
+.nav_bar {
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+
+.main-section {
+  min-height: calc(100vh - 80px);
+}
+
+#logoutBtn {
+  border: 1px solid #ffc107;
+}
